@@ -1,0 +1,2 @@
+# Rivals-du-scriot
+Script
